@@ -1,7 +1,7 @@
 ---
 name: add-analytics
 description: Add Google Analytics 4 tracking to any project. Detects framework, adds tracking code, sets up events, and configures privacy settings.
-argument-hint: [measurement-id] [--events] [--consent] [--debug]
+argument-hint: "<measurement-id> [--events] [--consent] [--debug]"
 ---
 
 # Google Analytics 4 Setup Skill

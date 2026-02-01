@@ -1,0 +1,17 @@
+{
+  "name": "google-analytics",
+  "description": "Add Google Analytics 4 tracking to any project with framework detection, event tracking, and privacy-first configuration",
+  "version": "1.0.0",
+  "author": {
+    "name": "Joseph Eftekhari"
+  },
+  "repository": "https://github.com/yourusername/claude-google-analytics-skill",
+  "keywords": [
+    "google-analytics",
+    "ga4",
+    "analytics",
+    "tracking",
+    "gtag"
+  ],
+  "license": "MIT"
+}
